@@ -1,0 +1,321 @@
+formula,gravimetric,Temperature,doi,Title
+Mg98Ni1.67La0.33,7.04,573.15,10.1016/j.ijhydene.2021.02.183,Study on the eutectic formation and its correlation with the hydrogen storage properties of Mg98Ni2-xLax alloys
+Mg2Ni,3.25,573,10.1016/j.ijhydene.2025.04.287,Effect of rare earth hydrides on hydrogen absorption and desorption properties of CeMgNi hydrogen storage alloy
+Ce0.2Mg1.8Ni,3.23,573,10.1016/j.ijhydene.2025.04.287,Effect of rare earth hydrides on hydrogen absorption and desorption properties of CeMgNi hydrogen storage alloy
+Ce0.3Mg1.7Ni,2.51,573,10.1016/j.ijhydene.2025.04.287,Effect of rare earth hydrides on hydrogen absorption and desorption properties of CeMgNi hydrogen storage alloy
+Ce0.4Mg1.6Ni,1.74,573,10.1016/j.ijhydene.2025.04.287,Effect of rare earth hydrides on hydrogen absorption and desorption properties of CeMgNi hydrogen storage alloy
+Ce0.5Mg1.5Ni,1.71,573,10.1016/j.ijhydene.2025.04.287,Effect of rare earth hydrides on hydrogen absorption and desorption properties of CeMgNi hydrogen storage alloy
+La0.25Y0.75MgNi3.5Co0.1Al0.4,1.035,303,10.1016/j.est.2024.111926,"Insights into the effects of Co and Al on the structural evolution and hydrogen storage properties of La0.25Y0.75MgNi3.5(Co,Al)0.5 alloys"
+La0.25Y0.75MgNi3.5Co0.2Al0.3,1.069,303,10.1016/j.est.2024.111926,"Insights into the effects of Co and Al on the structural evolution and hydrogen storage properties of La0.25Y0.75MgNi3.5(Co,Al)0.5 alloys"
+La0.25Y0.75MgNi3.5Co0.3Al0.2,1.087,303,10.1016/j.est.2024.111926,"Insights into the effects of Co and Al on the structural evolution and hydrogen storage properties of La0.25Y0.75MgNi3.5(Co,Al)0.5 alloys"
+La0.25Y0.75MgNi3.5Co0.4Al0.1,1.118,303,10.1016/j.est.2024.111926,"Insights into the effects of Co and Al on the structural evolution and hydrogen storage properties of La0.25Y0.75MgNi3.5(Co,Al)0.5 alloys"
+La0.25Y0.75MgNi3.5Co0.1Al0.4,1.1,333,10.1016/j.est.2024.111926,"Insights into the effects of Co and Al on the structural evolution and hydrogen storage properties of La0.25Y0.75MgNi3.5(Co,Al)0.5 alloys"
+La0.25Y0.75MgNi3.5Co0.2Al0.3,1.048,333,10.1016/j.est.2024.111926,"Insights into the effects of Co and Al on the structural evolution and hydrogen storage properties of La0.25Y0.75MgNi3.5(Co,Al)0.5 alloys"
+La0.25Y0.75MgNi3.5Co0.3Al0.2,1.02,333,10.1016/j.est.2024.111926,"Insights into the effects of Co and Al on the structural evolution and hydrogen storage properties of La0.25Y0.75MgNi3.5(Co,Al)0.5 alloys"
+La0.25Y0.75MgNi3.5Co0.4Al0.1,0.986,333,10.1016/j.est.2024.111926,"Insights into the effects of Co and Al on the structural evolution and hydrogen storage properties of La0.25Y0.75MgNi3.5(Co,Al)0.5 alloys"
+La0.67Ce0.05Y0.13Mg0.15Ni3.70Al0.15,1.46,298.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67Gd0.05Y0.13Mg0.15Ni3.70Al0.15,1.4,298.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67La0.05Y0.13Mg0.15Ni3.70Al0.15,1.23,298.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67Nd0.05Y0.13Mg0.15Ni3.70Al0.15,1.5,298.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67Sm0.05Y0.13Mg0.15Ni3.70Al0.15,1.43,298.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67Ce0.05Y0.13Mg0.15Ni3.70Al0.15,1.46,318.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67Gd0.05Y0.13Mg0.15Ni3.70Al0.15,1.44,318.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67La0.05Y0.13Mg0.15Ni3.70Al0.15,1.28,318.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67Nd0.05Y0.13Mg0.15Ni3.70Al0.15,1.41,318.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67Sm0.05Y0.13Mg0.15Ni3.70Al0.15,1.4,318.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67Ce0.05Y0.13Mg0.15Ni3.70Al0.15,1.46,338.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67Gd0.05Y0.13Mg0.15Ni3.70Al0.15,1.44,338.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67La0.05Y0.13Mg0.15Ni3.70Al0.15,1.28,338.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67Nd0.05Y0.13Mg0.15Ni3.70Al0.15,1.43,338.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La0.67Sm0.05Y0.13Mg0.15Ni3.70Al0.15,1.37,338.15,10.1016/j.ijhydene.2024.08.371,"Unraveling the hydrogen storage features of A5B19-type La0.67R0.05Y0.13Mg0.15Ni3.70Al0.15 (R = La, Ce, Nd, Sm, Gd) alloys"
+La1.6Y0.4Mg16Ni1,5.76,633,10.1016/j.jpcs.2022.110744,Effect of Y partially substituting La on the phase structure and hydrogen storage property of La–Mg–Ni alloys
+La1.7Y0.3Mg16Ni1,5.72,633,10.1016/j.jpcs.2022.110744,Effect of Y partially substituting La on the phase structure and hydrogen storage property of La–Mg–Ni alloys
+La1.8Y0.2Mg16Ni1,5.69,633,10.1016/j.jpcs.2022.110744,Effect of Y partially substituting La on the phase structure and hydrogen storage property of La–Mg–Ni alloys
+La1.9Y0.1Mg16Ni1,5.7,633,10.1016/j.jpcs.2022.110744,Effect of Y partially substituting La on the phase structure and hydrogen storage property of La–Mg–Ni alloys
+La10Mg80Ni10,3.3,633,10.1016/j.ijhydene.2021.06.127,Improvement of substituting La with Ce on hydrogen storage thermodynamics and kinetics of Mg-based alloys
+La9Ce1Mg80Ni10,4.53,633,10.1016/j.ijhydene.2021.06.127,Improvement of substituting La with Ce on hydrogen storage thermodynamics and kinetics of Mg-based alloys
+La8Ce2Mg80Ni10,5.55,633,10.1016/j.ijhydene.2021.06.127,Improvement of substituting La with Ce on hydrogen storage thermodynamics and kinetics of Mg-based alloys
+La7Ce3Mg80Ni10,5.49,633,10.1016/j.ijhydene.2021.06.127,Improvement of substituting La with Ce on hydrogen storage thermodynamics and kinetics of Mg-based alloys
+La6Ce4Mg80Ni10,4.87,633,10.1016/j.ijhydene.2021.06.127,Improvement of substituting La with Ce on hydrogen storage thermodynamics and kinetics of Mg-based alloys
+La10Mg80Ni10,5.388,633,10.1016/j.jallcom.2021.160905,A comparison study of hydrogen storage performances of as-cast La10-xRExMg80Ni10 (x = 0 or 3; RE = Sm or Ce) alloys
+La7Sm3Mg80Ni10,5.372,633,10.1016/j.jallcom.2021.160905,A comparison study of hydrogen storage performances of as-cast La10-xRExMg80Ni10 (x = 0 or 3; RE = Sm or Ce) alloys
+La7Ce3Mg80Ni10,5.379,633,10.1016/j.jallcom.2021.160905,A comparison study of hydrogen storage performances of as-cast La10-xRExMg80Ni10 (x = 0 or 3; RE = Sm or Ce) alloys
+Mg80Ni10La10,4.96,633,10.1016/j.ijhydene.2020.05.144,Improved hydrogen storage kinetics of Mg-based alloys by substituting La with Sm
+Mg80Ni10La9Sm1,4.86,633,10.1016/j.ijhydene.2020.05.144,Improved hydrogen storage kinetics of Mg-based alloys by substituting La with Sm
+Mg80Ni10La8Sm2,4.9,633,10.1016/j.ijhydene.2020.05.144,Improved hydrogen storage kinetics of Mg-based alloys by substituting La with Sm
+Mg80Ni10La7Sm3,4.83,633,10.1016/j.ijhydene.2020.05.144,Improved hydrogen storage kinetics of Mg-based alloys by substituting La with Sm
+Mg80Ni10La6Sm4,4.78,633,10.1016/j.ijhydene.2020.05.144,Improved hydrogen storage kinetics of Mg-based alloys by substituting La with Sm
+LaMg2Ni,1.95,564,10.1016/j.jallcom.2009.06.005,Hydrogen storage properties of LaMg2Ni prepared by induction melting
+Mg0.75Nb0.25,4,298.15,https://doi.org/10.1039/c2cp42136d,Body centered cubic magnesium niobium hydride with facile room temperature absorption and four weight percent reversible capacity
+Mg0.9In0.1,4.2,586,https://doi.org/10.1021/jp411265b,Fully Reversible De/hydriding of Mg Base Solid Solutions with Reduced Reaction Enthalpy and Enhanced Kinetics
+Mg0.95In0.05,5.3,586,https://doi.org/10.1021/jp411265b,Fully Reversible De/hydriding of Mg Base Solid Solutions with Reduced Reaction Enthalpy and Enhanced Kinetics
+Mg0.98In0.02,6.4,586,https://doi.org/10.1021/jp411265b,Fully Reversible De/hydriding of Mg Base Solid Solutions with Reduced Reaction Enthalpy and Enhanced Kinetics
+Mg0.9In0.05Al0.05,4.8,586,https://doi.org/10.1021/jp411265b,Fully Reversible De/hydriding of Mg Base Solid Solutions with Reduced Reaction Enthalpy and Enhanced Kinetics
+Mg1.7Ce0.3Ni,2.81,573,https://doi.org/10.4028/www.scientific.net/AMR.512-515.1503,"Hydrogen Storage Properties of Mg1.7 M0.3 Ni(M=Mg, La, Ce, Nd) Hydrogen Storage Alloys"
+Mg1.7La0.3Ni,2.46,573,https://doi.org/10.4028/www.scientific.net/AMR.512-515.1503,"Hydrogen Storage Properties of Mg1.7 M0.3 Ni(M=Mg, La, Ce, Nd) Hydrogen Storage Alloys"
+Mg1.7Nd0.3Ni,2.78,573,https://doi.org/10.4028/www.scientific.net/AMR.512-515.1503,"Hydrogen Storage Properties of Mg1.7 M0.3 Ni(M=Mg, La, Ce, Nd) Hydrogen Storage Alloys"
+Mg1.8Y0.2Ni,1.51,573.15,10.1088/2053-1591/ad0806,"Microstructure and hydrogen storage properties of Mg1.8Y0.2Ni1−yCoy (y = 0, 0.05, 0.1, 0.15, 0.2) alloys"
+Mg1.8Y0.2Ni0.8Co0.2,217,573.15,10.1088/2053-1591/ad0806,"Microstructure and hydrogen storage properties of Mg1.8Y0.2Ni1−yCoy (y = 0, 0.05, 0.1, 0.15, 0.2) alloys"
+Mg1.8Y0.2Ni0.8Co0.2,2.22,573.15,10.1088/2053-1591/ad0806,"Microstructure and hydrogen storage properties of Mg1.8Y0.2Ni1−yCoy (y = 0, 0.05, 0.1, 0.15, 0.2) alloys"
+Mg1.9Ti0.1Ni,3.4,473,10.1016/S0925-8388(98)00853-6,Hydrogen storage properties of nanocrystalline Mg1.9Ti0.1Ni made by mechanical alloying
+Mg2Cu,2.66,573.15,10.1016/j.jallcom.2006.04.024,Thermodynamic and electrochemical properties of nanocrystalline Mg2Cu-type hydrogen storage materials
+Mg2Cu,2.54,573,10.1016/j.ijhydene.2010.09.034,Structure and hydrogen storage properties of Mg2Cu1−xNix (x = 0–1) alloys
+Mg2Ni,3.58,573,10.1016/j.ijhydene.2010.09.034,Structure and hydrogen storage properties of Mg2Cu1−xNix (x = 0–1) alloys
+Mg2Cu0.8Ni0.2,2.74,573,10.1016/j.ijhydene.2010.09.034,Structure and hydrogen storage properties of Mg2Cu1−xNix (x = 0–1) alloys
+Mg2Cu0.6Ni0.4,2.97,573,10.1016/j.ijhydene.2010.09.034,Structure and hydrogen storage properties of Mg2Cu1−xNix (x = 0–1) alloys
+Mg2Cu0.4Ni0.6,3.22,573,10.1016/j.ijhydene.2010.09.034,Structure and hydrogen storage properties of Mg2Cu1−xNix (x = 0–1) alloys
+Mg2Cu0.2Ni0.8,3.41,573,10.1016/j.ijhydene.2010.09.034,Structure and hydrogen storage properties of Mg2Cu1−xNix (x = 0–1) alloys
+Mg2Ni0.75V0.25,2.9,623.15,10.1016/0360-3199(83)90179-9,The Mg2Ni0.75M0.25 alloys (M = 3d element): Their application to hydrogen storage
+Mg2Ni0.75Cr0.25,3,623.15,10.1016/0360-3199(83)90179-9,The Mg2Ni0.75M0.25 alloys (M = 3d element): Their application to hydrogen storage
+Mg2Ni0.75Fe0.25,2.8,623.15,10.1016/0360-3199(83)90179-9,The Mg2Ni0.75M0.25 alloys (M = 3d element): Their application to hydrogen storage
+Mg2Ni0.75Co0.25,3.1,623.15,10.1016/0360-3199(83)90179-9,The Mg2Ni0.75M0.25 alloys (M = 3d element): Their application to hydrogen storage
+Mg2Ni0.75Zn0.25,3.24,623.15,10.1016/0360-3199(83)90179-9,The Mg2Ni0.75M0.25 alloys (M = 3d element): Their application to hydrogen storage
+Mg2Co0.3333Fe0.3333Ni0.3333,3.18,573.15,https://doi.org/10.3390/inorganics13050135,"Mg2(Co1/3Fe1/3Ni1/3), Mg2(Cu1/3Fe1/3Ni1/3), Mg2(Co1/3Cu1/3Fe1/3), Mg2(Co1/3Cu1/3Ni1/3), and Mg2(Co1/4Cu1/4Fe1/4Ni1/4) Materials for Hydrogen Storage"
+Mg2Cu0.3333Fe0.3333Ni0.3333,2.66,573.15,https://doi.org/10.3390/inorganics13050135,"Mg2(Co1/3Fe1/3Ni1/3), Mg2(Cu1/3Fe1/3Ni1/3), Mg2(Co1/3Cu1/3Fe1/3), Mg2(Co1/3Cu1/3Ni1/3), and Mg2(Co1/4Cu1/4Fe1/4Ni1/4) Materials for Hydrogen Storage"
+Mg2Co0.3333Cu0.3333Fe0.3333,2.64,573.15,https://doi.org/10.3390/inorganics13050135,"Mg2(Co1/3Fe1/3Ni1/3), Mg2(Cu1/3Fe1/3Ni1/3), Mg2(Co1/3Cu1/3Fe1/3), Mg2(Co1/3Cu1/3Ni1/3), and Mg2(Co1/4Cu1/4Fe1/4Ni1/4) Materials for Hydrogen Storage"
+Mg2Co0.3333Cu0.3333Ni0.3333,2.81,573.15,https://doi.org/10.3390/inorganics13050135,"Mg2(Co1/3Fe1/3Ni1/3), Mg2(Cu1/3Fe1/3Ni1/3), Mg2(Co1/3Cu1/3Fe1/3), Mg2(Co1/3Cu1/3Ni1/3), and Mg2(Co1/4Cu1/4Fe1/4Ni1/4) Materials for Hydrogen Storage"
+Mg2Co0.25Cu0.25Fe0.25Ni0.25,3.19,573.15,https://doi.org/10.3390/inorganics13050135,"Mg2(Co1/3Fe1/3Ni1/3), Mg2(Cu1/3Fe1/3Ni1/3), Mg2(Co1/3Cu1/3Fe1/3), Mg2(Co1/3Cu1/3Ni1/3), and Mg2(Co1/4Cu1/4Fe1/4Ni1/4) Materials for Hydrogen Storage"
+Mg2Fe0.25Ni0.75,3.373,611.15,10.1016/0360-3199(83)90210-0,Hydrogen absorption in MgNiFe alloys
+Mg2Fe0.37Ni0.63,3.322,611.15,10.1016/0360-3199(83)90210-0,Hydrogen absorption in MgNiFe alloys
+Mg2FeH6,5.03,623,10.1088/0957-4484/21/9/095706,The synthesis and hydrogen storage properties of pure nanostructured Mg2FeH6
+Mg2FeH6,5.14,673,10.1088/0957-4484/21/9/095706,The synthesis and hydrogen storage properties of pure nanostructured Mg2FeH6
+Mg2FeH6,4.85,723,10.1088/0957-4484/21/9/095706,The synthesis and hydrogen storage properties of pure nanostructured Mg2FeH6
+Mg2Co,3,400,10.1016/j.jallcom.2006.12.007,Reversible hydrogen storage in Mg2CoH5 prepared by a combined milling-sintering procedure
+Mg2Ni0.8Mn0.2,3.7,520,10.1016/j.ijhydene.2023.01.180,Hydrogen storage behaviour of Cr- and Mn-doped Mg2Ni alloys fabricated via high-energy ball milling
+Mg2Ni0.9Cr0.1,3.7,490,10.1016/j.ijhydene.2023.01.180,Hydrogen storage behaviour of Cr- and Mn-doped Mg2Ni alloys fabricated via high-energy ball milling
+Mg2Ni0.7Al0.3,1.9,553,10.1016/S1003-6326(18)64893-9 ,"Microstructure and remarkably improved hydrogen storage properties of Mg2Ni alloys doped with metal elements of Al, Mn and Ti "
+Mg2Ni0.7Mn0.3,2.84,553,10.1016/S1003-6326(18)64893-9 ,"Microstructure and remarkably improved hydrogen storage properties of Mg2Ni alloys doped with metal elements of Al, Mn and Ti "
+Mg2Ni0.7Ti0.3,2.7,553,10.1016/S1003-6326(18)64893-9 ,"Microstructure and remarkably improved hydrogen storage properties of Mg2Ni alloys doped with metal elements of Al, Mn and Ti "
+Mg2Zr0.3Ni0.7,3.4,613.15,10.1016/S0925-8388(98)00222-9,Dehydriding properties of ternary Mg2Ni1−xZrx hydrides synthesized by ball milling and annealing
+Mg2Ni0.9Zr0.1,3.4,613.15,10.1016/S0925-8388(98)00222-9,Dehydriding properties of ternary Mg2Ni1−xZrx hydrides synthesized by ball milling and annealing
+Mg3Cd,2.8,573.15,10.1016/j.ijhydene.2012.04.065,Mg3Cd: A model alloy for studying the destabilization of magnesium hydride
+Mg3La,2.49,298.15,10.1016/j.scriptamat.2006.08.052,The hydrogen storage behavior of Mg3La and Mg3LaNi0.1
+Mg3LaNi0.1,2.18,298.15,10.1016/j.scriptamat.2006.08.052,The hydrogen storage behavior of Mg3La and Mg3LaNi0.1
+Mg3Nd,1.95,298.15,10.1016/S1001-0521(07)60091-6,Effect of Ni on Mg based hydrogen storage alloy Mg3Nd
+Mg3NdNi0.1,2.68,298.15,10.1016/S1001-0521(07)60091-6,Effect of Ni on Mg based hydrogen storage alloy Mg3Nd
+Mg3PrNi0.1,3.23,298,10.1016/j.scriptamat.2008.12.001,Structure and hydrogen storage properties of Mg3Pr and Mg3PrNi0.1 alloys
+Mg3Pr,2.58,298,10.1016/j.scriptamat.2008.12.001,Structure and hydrogen storage properties of Mg3Pr and Mg3PrNi0.1 alloys
+Mg51Zn20,3.6,573.15,10.1016/0360-3199(83)90167-2,Hydrogen storage in Mg51Zn20
+Mg77Ni20Ce3,2.06,593,10.1016/j.matchemphys.2024.129491,"Microstructure characteristics, dynamic kinetics and thermal properties of Mg77+xNi20-xCe3 (x=0, 5, 10, 15) hydrogen storage alloys"
+Mg77Ni20Ce3,2.64,623,10.1016/j.matchemphys.2024.129491,"Microstructure characteristics, dynamic kinetics and thermal properties of Mg77+xNi20-xCe3 (x=0, 5, 10, 15) hydrogen storage alloys"
+Mg77Ni20Ce3,2.75,653,10.1016/j.matchemphys.2024.129491,"Microstructure characteristics, dynamic kinetics and thermal properties of Mg77+xNi20-xCe3 (x=0, 5, 10, 15) hydrogen storage alloys"
+Mg87Ni10Ce3,5.07,533,10.1016/j.matchemphys.2024.129491,"Microstructure characteristics, dynamic kinetics and thermal properties of Mg77+xNi20-xCe3 (x=0, 5, 10, 15) hydrogen storage alloys"
+Mg92Ni5Ce3,4.69,533,10.1016/j.matchemphys.2024.129491,"Microstructure characteristics, dynamic kinetics and thermal properties of Mg77+xNi20-xCe3 (x=0, 5, 10, 15) hydrogen storage alloys"
+Mg87Ni10Ce3,5.66,653,10.1016/j.matchemphys.2024.129491,"Microstructure characteristics, dynamic kinetics and thermal properties of Mg77+xNi20-xCe3 (x=0, 5, 10, 15) hydrogen storage alloys"
+Mg92Ni5Ce3,5.51,653,10.1016/j.matchemphys.2024.129491,"Microstructure characteristics, dynamic kinetics and thermal properties of Mg77+xNi20-xCe3 (x=0, 5, 10, 15) hydrogen storage alloys"
+Mg77Ni20La3,4.92,683,https://doi.org/10.3390/ma16134576,"Microstructure Characteristics and Hydrogen Storage Kinetics of Mg77+xNi20−xLa3 (x = 0, 5, 10, 15) Alloys"
+Mg82Ni15La3,4.69,683,https://doi.org/10.3390/ma16134576,"Microstructure Characteristics and Hydrogen Storage Kinetics of Mg77+xNi20−xLa3 (x = 0, 5, 10, 15) Alloys"
+Mg90Ce5La5,5.43,593.15,10.1016/j.jmst.2020.02.042,"Phase transformation, thermodynamics and kinetics property of Mg90Ce5RE5 (RE = La, Ce, Nd) hydrogen storage alloys"
+Mg90Ce5La5,5.43,573.15,10.1016/j.jmst.2020.02.042,"Phase transformation, thermodynamics and kinetics property of Mg90Ce5RE5 (RE = La, Ce, Nd) hydrogen storage alloys"
+Mg90Ce5La5,5.28,553.15,10.1016/j.jmst.2020.02.042,"Phase transformation, thermodynamics and kinetics property of Mg90Ce5RE5 (RE = La, Ce, Nd) hydrogen storage alloys"
+Mg90Ce5La5,4.67,533.15,10.1016/j.jmst.2020.02.042,"Phase transformation, thermodynamics and kinetics property of Mg90Ce5RE5 (RE = La, Ce, Nd) hydrogen storage alloys"
+Mg90Ce5Nd5,5.97,593.15,10.1016/j.jmst.2020.02.042,"Phase transformation, thermodynamics and kinetics property of Mg90Ce5RE5 (RE = La, Ce, Nd) hydrogen storage alloys"
+Mg90Ce5Nd5,5.33,573.15,10.1016/j.jmst.2020.02.042,"Phase transformation, thermodynamics and kinetics property of Mg90Ce5RE5 (RE = La, Ce, Nd) hydrogen storage alloys"
+Mg90Ce5Nd5,5,553.15,10.1016/j.jmst.2020.02.042,"Phase transformation, thermodynamics and kinetics property of Mg90Ce5RE5 (RE = La, Ce, Nd) hydrogen storage alloys"
+Mg90Ce5Nd5,4.66,533.15,10.1016/j.jmst.2020.02.042,"Phase transformation, thermodynamics and kinetics property of Mg90Ce5RE5 (RE = La, Ce, Nd) hydrogen storage alloys"
+Mg90Ce5Sm5,5.3,633,https://doi.org/10.1016/j.jre.2019.05.012,"Phase evolution, hydrogen storage thermodynamics and kinetics of ternary Mg90Ce5Sm5 alloy"
+Mg90Ce5Sm5,5,553,https://doi.org/10.1016/j.jre.2019.05.012,"Phase evolution, hydrogen storage thermodynamics and kinetics of ternary Mg90Ce5Sm5 alloy"
+Mg90Ce5Y5,6,653.15,10.1016/j.ijhydene.2019.04.281,Improved hydrogen storage kinetics and thermodynamics of RE-Mg-based alloy by co-doping Ce–Y
+Mg90In5Y5,4,583,10.1016/j.ijhydene.2013.03.007,Enhanced reversible hydrogen storage properties of a Mg–In–Y ternary solid solution
+Mg90In5Y5,3.94,603,10.1016/j.ijhydene.2013.03.007,Enhanced reversible hydrogen storage properties of a Mg–In–Y ternary solid solution
+Mg90In5Y5,3.87,623,10.1016/j.ijhydene.2013.03.007,Enhanced reversible hydrogen storage properties of a Mg–In–Y ternary solid solution
+Mg90In5Y5,3.88,545,10.1016/j.ijhydene.2013.03.007,Enhanced reversible hydrogen storage properties of a Mg–In–Y ternary solid solution
+Mg90Ni10,4.26,373,10.1016/j.jallcom.2012.01.018,Hydrogen storage properties of Mg–Ni–Fe composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Ni8Fe2,4.27,373,10.1016/j.jallcom.2012.01.018,Hydrogen storage properties of Mg–Ni–Fe composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Ni6Fe4,4.44,373,10.1016/j.jallcom.2012.01.018,Hydrogen storage properties of Mg–Ni–Fe composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Ni4Fe6,4.6,373,10.1016/j.jallcom.2012.01.018,Hydrogen storage properties of Mg–Ni–Fe composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Ni2Fe8,4.78,373,10.1016/j.jallcom.2012.01.018,Hydrogen storage properties of Mg–Ni–Fe composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Ni8Fe2,4.81,493,10.1016/j.jallcom.2012.01.018,Hydrogen storage properties of Mg–Ni–Fe composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Ni4Fe6,4.97,493,10.1016/j.jallcom.2012.01.018,Hydrogen storage properties of Mg–Ni–Fe composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Ni2Fe8,5.07,493,10.1016/j.jallcom.2012.01.018,Hydrogen storage properties of Mg–Ni–Fe composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Y1.5Ce1.5Ni7,5.4,633.15,10.1016/j.ijhydene.2021.02.184,"Characterization of microstructure, hydrogen storage kinetics and thermodynamics of ball-milled Mg90Y1.5Ce1.5Ni7 alloy"
+Mg95Ni2Pr3,4.49,553,10.1016/j.mtcomm.2024.109380,Effect of ball milling nanocrystallization on hydrogen storage performance of Mg95Ni2Pr3 hydrogen storage alloy
+Mg95Sn3Zn2,5.5,553.15,10.1016/j.ijhydene.2018.11.173,Tuning the de/hydriding thermodynamics and kinetics of Mg by mechanical alloying with Sn and Zn
+Mg95Sn3Zn2,5.5,573.15,10.1016/j.ijhydene.2018.11.173,Tuning the de/hydriding thermodynamics and kinetics of Mg by mechanical alloying with Sn and Zn
+Mg95Sn3Zn2,5.5,593.15,10.1016/j.ijhydene.2018.11.173,Tuning the de/hydriding thermodynamics and kinetics of Mg by mechanical alloying with Sn and Zn
+Mg96NiLa3,6.2,593,https://doi.org/10.1021/acsaem.4c01850,Hydrogen Storage in Mg–Ni-Type Alloys with La and Sm Incorporation
+Mg96NiSm3,5.4,593,https://doi.org/10.1021/acsaem.4c01850,Hydrogen Storage in Mg–Ni-Type Alloys with La and Sm Incorporation
+Mg98Ni2,6.36,573.15,10.1016/j.ijhydene.2021.02.183,Study on the eutectic formation and its correlation with the hydrogen storage properties of Mg98Ni2-xLax alloys
+Mg98Ni1.33La0.67,6.84,573.15,10.1016/j.ijhydene.2021.02.183,Study on the eutectic formation and its correlation with the hydrogen storage properties of Mg98Ni2-xLax alloys
+Mg98Ni1La1,6.39,573.15,10.1016/j.ijhydene.2021.02.183,Study on the eutectic formation and its correlation with the hydrogen storage properties of Mg98Ni2-xLax alloys
+Nd5Mg41,4.431,553,10.1016/j.est.2024.110608,Effect of Ni content on hydrogen storage properties of Nd5Mg41 alloy
+Nd5Mg41Ni,4.464,553,10.1016/j.est.2024.110608,Effect of Ni content on hydrogen storage properties of Nd5Mg41 alloy
+Nd5Mg41Ni1,4.248,553,10.1016/j.est.2024.110608,Effect of Ni content on hydrogen storage properties of Nd5Mg41 alloy
+Nd5Mg41Ni3,4.129,553,10.1016/j.est.2024.110608,Effect of Ni content on hydrogen storage properties of Nd5Mg41 alloy
+Nd5Mg41Ni4,4.028,553,10.1016/j.est.2024.110608,Effect of Ni content on hydrogen storage properties of Nd5Mg41 alloy
+Sm5Mg41,5.45,613.15,10.1016/j.ijhydene.2016.02.108,"Structure, hydrogen storage kinetics and thermodynamics of Mg-base Sm5Mg41 alloy"
+Y0.7Mg0.3Ni1.75Al0.25,2.7,423.15,10.1016/j.ijhydene.2026.153464,Investigation of the hydrogen sorption behaviors of Y0.7Mg0.3Ni2-yAly (0.05 ≤ y ≤ 0.25) compounds
+Y0.7Mg0.3Ni1.85Al0.15,2.93,423.15,10.1016/j.ijhydene.2026.153464,Investigation of the hydrogen sorption behaviors of Y0.7Mg0.3Ni2-yAly (0.05 ≤ y ≤ 0.25) compounds
+Y0.7Mg0.3Ni1.8Al0.2,2.79,423.15,10.1016/j.ijhydene.2026.153464,Investigation of the hydrogen sorption behaviors of Y0.7Mg0.3Ni2-yAly (0.05 ≤ y ≤ 0.25) compounds
+Y0.7Mg0.3Ni1.95Al0.05,2.45,423.15,10.1016/j.ijhydene.2026.153464,Investigation of the hydrogen sorption behaviors of Y0.7Mg0.3Ni2-yAly (0.05 ≤ y ≤ 0.25) compounds
+Y0.7Mg0.3Ni1.9Al0.1,2.69,423.15,10.1016/j.ijhydene.2026.153464,Investigation of the hydrogen sorption behaviors of Y0.7Mg0.3Ni2-yAly (0.05 ≤ y ≤ 0.25) compounds
+YMgNi4,1.05,313,10.1016/S0925-8388(00)01065-3,Structural and hydriding properties of MgYNi4:: A new intermetallic compound with C15b-type Laves phase structure
+Mg2Ni,3.3,573,10.1016/j.jallcom.2008.12.018,Effect of substitution of Nd for Mg on the hydrogen storage properties of Mg2Ni alloy
+Mg1.9Nd0.1Ni,3.35,573,10.1016/j.jallcom.2008.12.018,Effect of substitution of Nd for Mg on the hydrogen storage properties of Mg2Ni alloy
+Mg1.8Nd0.2Ni,2.79,573,10.1016/j.jallcom.2008.12.018,Effect of substitution of Nd for Mg on the hydrogen storage properties of Mg2Ni alloy
+Mg1.7Nd0.3Ni,2.41,573,10.1016/j.jallcom.2008.12.018,Effect of substitution of Nd for Mg on the hydrogen storage properties of Mg2Ni alloy
+Mg2Ni,3.64,623,10.1016/j.jallcom.2008.12.018,Effect of substitution of Nd for Mg on the hydrogen storage properties of Mg2Ni alloy
+Mg1.9Nd0.1Ni,3.37,623,10.1016/j.jallcom.2008.12.018,Effect of substitution of Nd for Mg on the hydrogen storage properties of Mg2Ni alloy
+Mg1.8Nd0.2Ni,2.88,623,10.1016/j.jallcom.2008.12.018,Effect of substitution of Nd for Mg on the hydrogen storage properties of Mg2Ni alloy
+Mg1.7Nd0.3Ni,2.48,623,10.1016/j.jallcom.2008.12.018,Effect of substitution of Nd for Mg on the hydrogen storage properties of Mg2Ni alloy
+Mg2Ni0.75Ti0.25,3.346,523.15,10.1016/S0925-8388(01)01535-3,"Characteristics of Mg Ni M (M5Ti, Cr, Mn, Fe, Co, Ni, 2 0.75 0.25 Cu and Zn) alloys after surface treatment"
+Mg2Ni0.75Cr0.25,3.427,523.15,10.1016/S0925-8388(01)01535-3,"Characteristics of Mg Ni M (M5Ti, Cr, Mn, Fe, Co, Ni, 2 0.75 0.25 Cu and Zn) alloys after surface treatment"
+Mg2Ni0.75Mn0.25,3.328,523.15,10.1016/S0925-8388(01)01535-3,"Characteristics of Mg Ni M (M5Ti, Cr, Mn, Fe, Co, Ni, 2 0.75 0.25 Cu and Zn) alloys after surface treatment"
+Mg2Ni0.75Fe0.25,3.373,523.15,10.1016/S0925-8388(01)01535-3,"Characteristics of Mg Ni M (M5Ti, Cr, Mn, Fe, Co, Ni, 2 0.75 0.25 Cu and Zn) alloys after surface treatment"
+Mg2Ni0.75Co0.25,3.346,523.15,10.1016/S0925-8388(01)01535-3,"Characteristics of Mg Ni M (M5Ti, Cr, Mn, Fe, Co, Ni, 2 0.75 0.25 Cu and Zn) alloys after surface treatment"
+Mg2Ni,3.427,523.15,10.1016/S0925-8388(01)01535-3,"Characteristics of Mg Ni M (M5Ti, Cr, Mn, Fe, Co, Ni, 2 0.75 0.25 Cu and Zn) alloys after surface treatment"
+Mg2Ni0.75Cu0.25,3.346,523.15,10.1016/S0925-8388(01)01535-3,"Characteristics of Mg Ni M (M5Ti, Cr, Mn, Fe, Co, Ni, 2 0.75 0.25 Cu and Zn) alloys after surface treatment"
+Mg2Ni0.75Zn0.25,3.373,523.15,10.1016/S0925-8388(01)01535-3,"Characteristics of Mg Ni M (M5Ti, Cr, Mn, Fe, Co, Ni, 2 0.75 0.25 Cu and Zn) alloys after surface treatment"
+Mg91.9Ni4.3Y3.8,5.97,573.15,10.1016/j.ijhydene.2013.05.149,Facilitating de/hydrogenation by long-period stacking ordered structure in Mg based alloys
+Mg91.9Ni4.3Y3.8,5.36,523.15,10.1016/j.ijhydene.2013.05.149,Facilitating de/hydrogenation by long-period stacking ordered structure in Mg based alloys
+Mg91.9Ni4.3Y3.8,4.95,473.15,10.1016/j.ijhydene.2013.05.149,Facilitating de/hydrogenation by long-period stacking ordered structure in Mg based alloys
+Mg91.4Ni7Y1.6,4.27,423.15,https://doi.org/10.1016/j.jma.2021.11.026,Enhancing hydrogen storage performance via optimizing Y and Ni element in magnesium alloy
+Mg91.4Ni7Y1.6,5.17,573.15,https://doi.org/10.1016/j.jma.2021.11.026,Enhancing hydrogen storage performance via optimizing Y and Ni element in magnesium alloy
+Mg91.4Ni7Y1.6,6.44,623.15,https://doi.org/10.1016/j.jma.2021.11.026,Enhancing hydrogen storage performance via optimizing Y and Ni element in magnesium alloy
+Mg92.8Ni2.4Y4.8,4.14,423.15,https://doi.org/10.1016/j.jma.2021.11.026,Enhancing hydrogen storage performance via optimizing Y and Ni element in magnesium alloy
+Mg92.8Ni2.4Y4.8,4.75,573.15,https://doi.org/10.1016/j.jma.2021.11.026,Enhancing hydrogen storage performance via optimizing Y and Ni element in magnesium alloy
+Mg92.8Ni2.4Y4.8,4.9,623.15,https://doi.org/10.1016/j.jma.2021.11.026,Enhancing hydrogen storage performance via optimizing Y and Ni element in magnesium alloy
+ Mg98.5Gd1Zn0.5,6.5,593.15,10.1016/j.ijhydene.2021.07.140,Hydrogen storage properties of Mg98.5Gd1Zn0.5 and Mg98.5Gd0.5Y0.5Zn0.5 alloys containing LPSO phases
+Mg98.5Gd0.5Y0.5Zn0.5,6.5,593.15,10.1016/j.ijhydene.2021.07.140,Hydrogen storage properties of Mg98.5Gd1Zn0.5 and Mg98.5Gd0.5Y0.5Zn0.5 alloys containing LPSO phases
+Mg93Cu6.53Y0.67,5.6,573.15,10.1016/j.ijhydene.2019.06.089,In-situ hydrogen-induced evolution and de-/hydrogenation behaviors of the Mg93Cu7-xYx alloys with equalized LPSO and eutectic structure
+Mg93Cu5.67Y1.33,5.49,573.15,10.1016/j.ijhydene.2019.06.089,In-situ hydrogen-induced evolution and de-/hydrogenation behaviors of the Mg93Cu7-xYx alloys with equalized LPSO and eutectic structure
+Mg93Cu5Y2,5.43,573.15,10.1016/j.ijhydene.2019.06.089,In-situ hydrogen-induced evolution and de-/hydrogenation behaviors of the Mg93Cu7-xYx alloys with equalized LPSO and eutectic structure
+Mg95Al5,7.17,573,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg95Al5,7.28,593,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg95Al5,7.42,613,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg95Al5,7.53,633,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg94Al5Y1,7.2,573,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg94Al5Y1,7.33,593,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg94Al5Y1,7.38,613,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg94Al5Y1,7.38,633,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg93Al5Y2,7.06,573,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg93Al5Y2,7.15,593,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg93Al5Y2,7.18,613,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg93Al5Y2,7.18,633,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg92Al5Y3,6.76,573,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg92Al5Y3,6.81,593,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg92Al5Y3,6.86,613,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg92Al5Y3,6.93,633,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg91Al5Y4,6.12,573,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg91Al5Y4,6.13,593,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg91Al5Y4,6.28,613,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg91Al5Y4,6.3,633,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg90Al5Y5,6.09,573,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg90Al5Y5,6.2,593,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg90Al5Y5,6.38,613,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg90Al5Y5,6.3,633,10.1016/j.ijhydene.2022.02.017,Investigation on the gaseous hydrogen storage properties of as-cast Mg95-xAl5Yx (x = 0–5) alloys
+Mg96NiY3,5.28,633,10.1016/j.ijhydene.2024.05.112,"Investigation of microstructure characteristics, kinetics, and thermodynamics of Mg–Ni-RE (RE = Y and RE = Ce) hydrogen storage alloys"
+Mg96NiY3,5.39,613,10.1016/j.ijhydene.2024.05.112,"Investigation of microstructure characteristics, kinetics, and thermodynamics of Mg–Ni-RE (RE = Y and RE = Ce) hydrogen storage alloys"
+Mg96NiY3,5.32,593,10.1016/j.ijhydene.2024.05.112,"Investigation of microstructure characteristics, kinetics, and thermodynamics of Mg–Ni-RE (RE = Y and RE = Ce) hydrogen storage alloys"
+Mg96NiY3,5.35,573,10.1016/j.ijhydene.2024.05.112,"Investigation of microstructure characteristics, kinetics, and thermodynamics of Mg–Ni-RE (RE = Y and RE = Ce) hydrogen storage alloys"
+Mg96NiY3,5.14,553,10.1016/j.ijhydene.2024.05.112,"Investigation of microstructure characteristics, kinetics, and thermodynamics of Mg–Ni-RE (RE = Y and RE = Ce) hydrogen storage alloys"
+Mg96NiCe3,5.61,633,10.1016/j.ijhydene.2024.05.112,"Investigation of microstructure characteristics, kinetics, and thermodynamics of Mg–Ni-RE (RE = Y and RE = Ce) hydrogen storage alloys"
+Mg96NiCe3,5.599,613,10.1016/j.ijhydene.2024.05.112,"Investigation of microstructure characteristics, kinetics, and thermodynamics of Mg–Ni-RE (RE = Y and RE = Ce) hydrogen storage alloys"
+Mg96NiCe3,5.3,593,10.1016/j.ijhydene.2024.05.112,"Investigation of microstructure characteristics, kinetics, and thermodynamics of Mg–Ni-RE (RE = Y and RE = Ce) hydrogen storage alloys"
+Mg96NiCe3,5.26,573,10.1016/j.ijhydene.2024.05.112,"Investigation of microstructure characteristics, kinetics, and thermodynamics of Mg–Ni-RE (RE = Y and RE = Ce) hydrogen storage alloys"
+Mg96NiCe3,5.39,553,10.1016/j.ijhydene.2024.05.112,"Investigation of microstructure characteristics, kinetics, and thermodynamics of Mg–Ni-RE (RE = Y and RE = Ce) hydrogen storage alloys"
+Mg,3.25,473,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg,5.21,493,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg,5.58,523,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg95Ni5,1.32,313,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg95Ni5,5.8,473,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg95Ni5,5.79,493,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg95Ni5,5.86,523,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Ni10,2.07,313,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Ni10,5.69,473,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Ni10,5.73,493,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Ni10,5.78,523,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg80Ni20,3.7,313,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg80Ni20,4.27,473,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg80Ni20,4.28,493,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg80Ni20,4.32,523,https://doi.org/10.1039/c5ra09754a,Remarkable hydrogen storage properties at low temperature of Mg–Ni composites prepared by hydriding combustion synthesis and mechanical milling
+Mg90Ni5Y5,4.34,633.15,10.1016/j.jpcs.2024.112284,"Microstructure, hydrogen storage properties, and thermodynamic characterization of ball-milled Mg90Ni5Y5 alloy"
+Mg90Ni5Y5,4.81,613.15,10.1016/j.jpcs.2024.112284,"Microstructure, hydrogen storage properties, and thermodynamic characterization of ball-milled Mg90Ni5Y5 alloy"
+Mg90Ni5Y5,4.72,593.15,10.1016/j.jpcs.2024.112284,"Microstructure, hydrogen storage properties, and thermodynamic characterization of ball-milled Mg90Ni5Y5 alloy"
+Mg90Ni5Y5,4.73,573.15,10.1016/j.jpcs.2024.112284,"Microstructure, hydrogen storage properties, and thermodynamic characterization of ball-milled Mg90Ni5Y5 alloy"
+Mg90Ni5Y5,4.82,553.15,10.1016/j.jpcs.2024.112284,"Microstructure, hydrogen storage properties, and thermodynamic characterization of ball-milled Mg90Ni5Y5 alloy"
+Mg90Ni5Y5,5.04,533.15,10.1016/j.jpcs.2024.112284,"Microstructure, hydrogen storage properties, and thermodynamic characterization of ball-milled Mg90Ni5Y5 alloy"
+Mg90Ni5Y5,4.97,513.15,10.1016/j.jpcs.2024.112284,"Microstructure, hydrogen storage properties, and thermodynamic characterization of ball-milled Mg90Ni5Y5 alloy"
+Mg90Ni5Y5,4.85,473.15,10.1016/j.jpcs.2024.112284,"Microstructure, hydrogen storage properties, and thermodynamic characterization of ball-milled Mg90Ni5Y5 alloy"
+Mg90Ni5Y5,4.82,423.15,10.1016/j.jpcs.2024.112284,"Microstructure, hydrogen storage properties, and thermodynamic characterization of ball-milled Mg90Ni5Y5 alloy"
+Mg90Ni5Y5,3.89,373.15,10.1016/j.jpcs.2024.112284,"Microstructure, hydrogen storage properties, and thermodynamic characterization of ball-milled Mg90Ni5Y5 alloy"
+Mg90Ce10,5.04,593.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce10,4.99,573.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce10,4.71,523.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce10,3.69,473.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce10,2.17,373.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce5Ni5,5.52,593.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce5Ni5,5.53,573.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce5Ni5,5.54,523.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce5Ni5,5.33,473.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce5Ni5,2.81,373.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce3Ni4Y3,5.71,593.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce3Ni4Y3,5.77,573.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce3Ni4Y3,5.81,523.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce3Ni4Y3,5.49,473.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+Mg90Ce3Ni4Y3,3.11,373.15,10.1016/j.matchar.2021.111583,"Characterization on the kinetics and thermodynamics of Mg-based hydrogen storage alloy by the multiple alloying of Ce, Ni and Y elements"
+LaCaMgNi9,1.786,293.15,10.1016/S0925-8388(00)00694-0,Hydriding properties of LaNi3 and CaNi3 and their substitutes with PuNi3-type structure
+La0.5Ca1.5MgNi9,1.885,293.15,10.1016/S0925-8388(00)00694-0,Hydriding properties of LaNi3 and CaNi3 and their substitutes with PuNi3-type structure
+CaTiMgNi9,1.854,293.15,10.1016/S0925-8388(00)00694-0,Hydriding properties of LaNi3 and CaNi3 and their substitutes with PuNi3-type structure
+LaCaMgNi6Al3,1.85,293.15,10.1016/S0925-8388(00)00694-0,Hydriding properties of LaNi3 and CaNi3 and their substitutes with PuNi3-type structure
+LaCaMgNi6Mn3,1.787,293.15,10.1016/S0925-8388(00)00694-0,Hydriding properties of LaNi3 and CaNi3 and their substitutes with PuNi3-type structure
+Mg0.8Li0.1Ni0.1,2.04,583.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.8Li0.1Zn0.1,1.63,583.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.8Li0.1Sn0.1,1.7,583.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.8Li0.1Si0.1,1.26,583.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.8Li0.1Cu0.1,0.86,583.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.7Li0.1Ni0.1Sn0.1,2.32,583.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.8Li0.05Ni0.1Sn0.05,2.48,583.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.75Li0.1Ni0.1Cu0.05,1.05,583.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.62Al0.38,2.3,573.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.59Al0.36Ni0.05,3.36,573.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.59Al0.36La0.05,3.04,573.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.59Al0.36Y0.05,2.01,573.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.56Al0.34La0.10,2.12,573.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.56Al0.34Y0.10,3.29,573.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.56Al0.34Ni0.05Y0.05,2.58,573.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.8Al0.1Y0.1,4.08,573.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg0.8Al0.1La0.1,4.22,573.15,10.1016/0360-3199(86)90082-0,"Viswanathan, Balasubramanian. “Magnesium and Magnesium Alloy Hydrides."
+Mg2Ni,3.59,613,10.1016/0022-5088(82)90284-3,Pressure-composition isotherms of MgNiH2 alloys
+Mg2Ni0.75V0.25,2.9,523,10.1016/0360-3199(83)90179-9,The Mg2Ni0.75M0.25 alloys (M = 3d element): Their application to hydrogen storage
+Mg2Ni0.9Zr0.1,3.36,613,10.1016/S0925-8388(98)00222-9,Dehydriding properties of ternary Mg2Ni1−xZrx hydrides synthesized by ball milling and annealing
+Mg2Ni0.75Cr0.25,3,521,10.1016/S0925-8388(01)01535-3,"Characteristics of Mg2Ni0.75M0.25 (M=Ti, Cr, Mn, Fe, Co, Ni, Cu and Zn) alloys after surface treatment"
+Mg2Ni0.75Co0.25,3.2,523,10.1016/S0925-8388(01)01535-3,"Characteristics of Mg2Ni0.75M0.25 (M=Ti, Cr, Mn, Fe, Co, Ni, Cu and Zn) alloys after surface treatment"
+Mg2Ni0.75Fe0.25,3.3,573,10.1016/S0925-8388(97)00170-9,Pressure-composition isotherms of the Mg2Ni0.75Fe0.25-Mg system synthesized by replacement-diffusion method
+Mg2Ni0.85Al0.15,3.4,600,10.1016/S0925-8388(01)01594-8,Hydrogen absorption and electrochemical properties of Mg2−xNi (x=0–0.5) alloys prepared by bulk mechanical alloying
+Mg2Ni0.75Be0.25,3.5,610,10.1016/0360-3199(82)90068-4,Hydrogen absorption in beryllium substituted Mg2Ni
+Mg1.9Ti0.1Ni,3,523,10.1016/S0925-8388(98)00853-6,Hydrogen storage properties of nanocrystalline Mg1.9Ti0.1Ni made by mechanical alloying
+Mg1.92Al0.08Ni,3.35,568,10.1016/0022-5088(83)90252-7,Dehydriding reaction kinetics in the improved intermetallic Mg2NiH system
+Mg1.9Al0.1Ni,2.99,553,10.1016/j.jallcom.2005.01.036,A mathematical calculation of the hydriding characteristics of Mg2−xAxNi1−yBy alloy systems
+Mg1.7Al0.3Ni,2.7,585,10.1016/j.jallcom.2005.01.036,A mathematical calculation of the hydriding characteristics of Mg2−xAxNi1−yBy alloy systems
+Mg1.9Ag0.1Ni,3.42,573,10.1016/j.jallcom.2005.01.036,A mathematical calculation of the hydriding characteristics of Mg2−xAxNi1−yBy alloy systems
+Mg1.95Ag0.05Ni,3.54,573,10.1016/j.jallcom.2005.01.036,A mathematical calculation of the hydriding characteristics of Mg2−xAxNi1−yBy alloy systems
+Mg2Ni,3.15,573,10.1016/j.jallcom.2005.01.036,A mathematical calculation of the hydriding characteristics of Mg2−xAxNi1−yBy alloy systems
+LaMg2Ni9,0.3,353,10.1016/j.mseb.2006.04.020,Effect of La/Mg on the hydrogen storage capacities and electrochemical performances of La–Mg–Ni alloys
+La1.5Mg1.5Ni9,0.5755,353,10.1016/j.mseb.2006.04.020,Effect of La/Mg on the hydrogen storage capacities and electrochemical performances of La–Mg–Ni alloys
+La2MgNi9,1.017,353,10.1016/j.mseb.2006.04.020,Effect of La/Mg on the hydrogen storage capacities and electrochemical performances of La–Mg–Ni alloys
+La2.5Mg0.5Ni9,0.9535,353,10.1016/j.mseb.2006.04.020,Effect of La/Mg on the hydrogen storage capacities and electrochemical performances of La–Mg–Ni alloys
+Mg80Ni20,4.64,543,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg79Ni20Y1,4.37,543,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg77Ni20Y3,4.21,543,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg75Ni20Y5,4.13,543,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg73Ni20Y7,3.66,543,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg80Ni20,2.22,493,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg79Ni20Y1,3.12,493,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg77Ni20Y3,3.84,493,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg75Ni20Y5,3.63,493,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg73Ni20Y7,3.31,493,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg80Ni20,0.96,443,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg79Ni20Y1,1.5,443,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg77Ni20Y3,3.25,443,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg75Ni20Y5,3.44,443,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg73Ni20Y7,3.18,443,10.1016/j.ijhydene.2019.01.216,"Microstructure characteristics, hydrogen storage kinetic and thermodynamic properties of Mg80–xNi20Yx (x = 0–7) alloys"
+Mg90Ni5Y5,5.39,473.15,10.1016/j.ijhydene.2022.06.056,"Microstructure characteristics, hydrogen storage thermodynamic and kinetic properties of Mg–Ni–Y based hydrogen storage alloys"
+Mg90Ni5Y5,5.84,523.15,10.1016/j.ijhydene.2022.06.056,"Microstructure characteristics, hydrogen storage thermodynamic and kinetic properties of Mg–Ni–Y based hydrogen storage alloys"
+Mg90Ni5Y5,5.88,573.15,10.1016/j.ijhydene.2022.06.056,"Microstructure characteristics, hydrogen storage thermodynamic and kinetic properties of Mg–Ni–Y based hydrogen storage alloys"
+Mg85Ni10Y5,5.94,473.15,10.1016/j.ijhydene.2022.06.056,"Microstructure characteristics, hydrogen storage thermodynamic and kinetic properties of Mg–Ni–Y based hydrogen storage alloys"
+Mg85Ni10Y5,5.1,523.15,10.1016/j.ijhydene.2022.06.056,"Microstructure characteristics, hydrogen storage thermodynamic and kinetic properties of Mg–Ni–Y based hydrogen storage alloys"
+Mg85Ni10Y5,5.17,573.15,10.1016/j.ijhydene.2022.06.056,"Microstructure characteristics, hydrogen storage thermodynamic and kinetic properties of Mg–Ni–Y based hydrogen storage alloys"
+Mg80Ni15Y5,4.57,473.15,10.1016/j.ijhydene.2022.06.056,"Microstructure characteristics, hydrogen storage thermodynamic and kinetic properties of Mg–Ni–Y based hydrogen storage alloys"
+Mg80Ni15Y5,4.53,523.15,10.1016/j.ijhydene.2022.06.056,"Microstructure characteristics, hydrogen storage thermodynamic and kinetic properties of Mg–Ni–Y based hydrogen storage alloys"
+Mg80Ni15Y5,4.75,573.15,10.1016/j.ijhydene.2022.06.056,"Microstructure characteristics, hydrogen storage thermodynamic and kinetic properties of Mg–Ni–Y based hydrogen storage alloys"
